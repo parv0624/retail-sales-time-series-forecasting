@@ -1,0 +1,2 @@
+xgboost_validation_mae,xgboost_validation_rmse,xgboost_test_mae,xgboost_test_rmse,baseline_test_mae,baseline_test_rmse
+54.30756759643555,66.76169943701815,67.31645202636719,81.69070085063997,109.54796874999998,125.27766482772375
